@@ -3,6 +3,19 @@ entries:
   ff-common:
   - apiVersion: v2
     appVersion: "8.0"
+    created: "2026-12-03T12:51:42.501000436Z"
+    deprecated: true
+    description: ff-common chart building components and helpers for the Frank!Framework
+    digest: 5bcd07d931d610d6293c8ea726322ab114c0a9df6f5e0f65f23e0746e6b3a683
+    home: https://frankframework.org
+    icon: https://raw.githubusercontent.com/frankframework/charts/master/charts/ff-common/icon.svg
+    name: ff-common
+    type: library
+    urls:
+    - https://github.com/frankframework/charts/releases/download/ff-common-0.2.1/ff-common-0.2.1.tgz
+    version: 0.2.1
+  - apiVersion: v2
+    appVersion: "8.0"
     created: "2025-05-20T15:19:43.003308441Z"
     deprecated: true
     description: ff-common chart building components and helpers for the Frank!Framework
@@ -2376,4 +2389,4 @@ entries:
     urls:
     - https://github.com/frankframework/charts/releases/download/frankframework-0.2.10/frankframework-0.2.10.tgz
     version: 0.2.10
-generated: "2026-08-25T12:17:06.839115924Z"
+generated: "2026-12-03T12:51:42.501317067Z"
